@@ -1,0 +1,8 @@
+<resources>
+    <color name="purple_600">#6366F1</color>
+    <color name="white">#FFFFFF</color>
+    <color name="muted">#999999</color>
+    <color name="text_dark">#000000</color>
+    <color name="green_main">#10B981</color>
+    <color name="red_main">#F44336</color>
+</resources>
